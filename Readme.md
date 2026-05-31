@@ -1,63 +1,107 @@
-#🚖 Uber Supply Demand Gap Analysis
+# Uber Supply Demand Gap Analysis
 
-📋 Project Overview
+Analyzing ride request patterns, demand-supply gaps, and trip fulfillment challenges to improve operational efficiency and customer experience using Excel, SQL, and Python.
 
-This project analyzes the demand–supply gap in Uber rides with a focus on time-based ride performance — including ride requests, cancellations, and car availability.
-By studying how these metrics vary across different time slots (morning, afternoon, evening, night), the goal is to help Uber improve its driver allocation strategy and minimize customer dissatisfaction.
+## 📌 Project Overview
 
-💼 Business Problem
+The Uber Supply Demand Gap Analysis project aims to identify operational challenges affecting ride fulfillment by analyzing ride request patterns, cancellations, and car availability.
 
-Uber faces a recurring challenge where customer ride requests exceed the number of available cars, especially during peak hours.
-This results in:
-High cancellation rates
-More instances of “No Cars Available”
-Increased waiting time for users
-This project aims to quantify and visualize these issues, identify critical time slots, and propose data-backed recommendations for improvement.
+## 🎯 Business Problem
 
-🎯 Objectives
+Ride-sharing platforms often experience situations where customer demand exceeds available driver supply, resulting in:
+- Increased ride cancellations
+- Higher waiting times
+- No Cars Available situations
+- Poor customer experience
 
-Analyze ride requests time-wise (early morning, morning rush, day, evening rush, night).
-Identify when cancellations and no car available cases are highest.
-Calculate demand vs supply ratio for each time slot.
-Suggest strategies to minimize the demand gap.
+## 📂 Dataset Information
 
-🧰 Tools & Technologies Used
+The dataset used in this project is stored in the Project Data/Files folder and contains Uber ride request information, including request details, pickup locations, trip status, and timestamps.
 
-Excel – Initial data cleaning, time categorization, and pivot analysis
-![Dashboard](https://github.com/harshsutar2001/Uber_Supply_Demand_Gap_Analysis/blob/main/F-Excel-DashBoard.Image.png?raw=true)
-SQL – Querying data for time-wise trends and percentage calculations
-Python (Pandas, NumPy, Matplotlib, Seaborn) – Exploratory Data Analysis (EDA) and visualization
+The cleaned dataset was prepared using Excel and subsequently used for SQL analysis, Python-based exploratory data analysis (EDA), and dashboard creation.
 
-🔍 Key Analysis Performed
+## 🛠️ Tools & Technologies Used
 
-Segmented rides into time slots to compare demand and supply.
+### Microsoft Excel
+- Data Cleaning
+- Dashboard Development
 
-Calculated percentages of completed, cancelled, and unavailable rides per time category.
-Visualized the peak hours for cancellations and unavailability.
-Identified potential operational bottlenecks affecting ride availability.
+### SQL Server
+- Data Analysis
+- Business Insights
 
-📈 Insights & Findings
+### Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 
-Most “No Cars Available” issues occur during office hours due to low driver supply.
-High cancellation rates during peak hours suggest poor driver distribution.
-Improving driver allocation in specific zones and time slots can significantly reduce cancellations.
+## 🔄 Project Workflow
 
-💡 Recommendations
+### Step 1: Data Cleaning
+- Removed inconsistencies
+- Standardized date and time formats
+- Created time-slot categories
 
-Introduce driver incentives during high-demand slots.
-Use real-time data monitoring for demand prediction.
-Increase driver availability near airport and business zones during peak times.
+### Step 2: Exploratory Data Analysis
+- Analyzed ride demand patterns
+- Examined trip status distribution
+- Identified peak demand periods
 
-📂 Project Structure
-Uber_Demand_Gap_Analysis/
-│
-├── data/
-│   └── uber_data.xlsx
-├── sql_queries/
-│   └── timewise_analysis.sql
-├── notebooks/
-│   └── uber_demand_gap_analysis.ipynb
-├── visuals/
-│   └── timewise_demand_chart.png
-├── README.md
-└── requirements.txt
+### Step 3: SQL Analysis
+- Generated business insights
+- Performed trend analysis
+- Analyzed demand-supply gaps
+
+### Step 4: Dashboard Creation
+- Built an interactive Excel dashboard
+- Visualized key business metrics
+
+## 💡 Key Insights
+
+- Peak demand occurs during Morning and Evening hours.
+- Airport pickup requests experience higher cancellation rates.
+- Vehicle shortages significantly impact ride completion rates.
+- Demand exceeds supply during peak periods.
+
+## 🚀 Recommendations
+
+- Increase driver availability during peak hours.
+- Reduce driver cancellations through incentive programs.
+- Improve driver allocation around airport locations.
+- Use demand forecasting for better supply planning.
+
+## 📊 Dashboard Preview
+
+![Dashboard](F-Excel-DashBoard.Image.png)
+
+## 📁 Project Structure
+
+Uber_Supply_Demand_Gap_Analysis/
+
+├── Dataset/
+
+├── SQL/
+
+├── Python/
+
+├── Dashboard/
+
+├── Report/
+
+└── README.md
+
+## 👨‍💻 Author
+
+Harshvardhan Sutar
+
+Aspiring Data Analyst
+
+Skills:
+- SQL
+- Python
+- Excel
+
+
+
+
